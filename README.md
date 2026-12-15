@@ -75,3 +75,4 @@ Embedded subtitle tracks are copied through in containers that support them, suc
 Boilsoft Video Joiner is a product of Boilsoft, Inc. Windows is a trademark of Microsoft Corporation. FFmpeg is used under its own license terms. Feature behavior may change between versions; refer to the release table above for what each build includes.
 
 <!-- m:62760e9703 -->
+
